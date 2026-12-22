@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dakusha — графический дизайн, айдентика, логотипы, постеры и презентации.">
+  <title>DAKUSHA — graphic design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Dakusha — на главную">DAKUSHA<span>®</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#works" data-ru="Работы" data-en="Works">Работы</a>
+      <a href="#about" data-ru="Обо мне" data-en="About">Обо мне</a>
+      <a href="#services" data-ru="Услуги" data-en="Services">Услуги</a>
+      <a href="#contact" data-ru="Контакты" data-en="Contact">Контакты</a>
+    </nav>
+    <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">EN <span>↗</span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-meta mono">
+        <span><i class="status-dot"></i><span data-ru="СЕЙЧАС В СЕТИ" data-en="AVAILABLE ONLINE">СЕЙЧАС В СЕТИ</span></span>
+        <span>VISUAL DESIGN / 2026</span>
+      </div>
+      <div class="hero-stage">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="spark spark-a">✳</div><div class="spark spark-b">✦</div><div class="spark spark-c">✧</div>
+        <p class="eyebrow mono" data-ru="НЕБОЛЬШАЯ СТУДИЯ В ОДНОМ ЛИЦЕ" data-en="A ONE-PERSON CREATIVE SPACE">НЕБОЛЬШАЯ СТУДИЯ В ОДНОМ ЛИЦЕ</p>
+        <h1 class="chrome-logo" aria-label="Dakusha">DAKUSHA</h1>
+        <div class="hero-bottom">
+          <p data-ru="Привет! Я Dakusha — создаю визуальные решения, которые хочется рассматривать." data-en="Hi! I'm Dakusha — creating visual ideas worth looking at.">Привет! Я Dakusha — создаю визуальные решения, которые хочется рассматривать.</p>
+          <a class="round-link" href="#works"><span data-ru="СМОТРЕТЬ РАБОТЫ" data-en="EXPLORE WORKS">СМОТРЕТЬ РАБОТЫ</span><b>↘</b></a>
+        </div>
+        <div class="hero-index mono">DK / 001</div>
+      </div>
+      <div class="ticker" aria-label="Специализация"><div class="ticker-track">GRAPHIC DESIGN ✳ VISUAL IDENTITY ✳ POSTERS ✳ PRESENTATIONS ✳ GRAPHIC DESIGN ✳ VISUAL IDENTITY ✳ POSTERS ✳ PRESENTATIONS ✳&nbsp;</div></div>
+    </section>
+
+    <section class="works section-wrap" id="works">
+      <div class="section-heading">
+        <div><p class="eyebrow mono">01 / PORTFOLIO</p><h2 data-ru="Избранные работы<span>—</span>" data-en="Selected works<span>—</span>">Избранные работы<span>—</span></h2></div>
+        <p class="section-note" data-ru="Здесь будут проекты, идеи и визуальные эксперименты." data-en="A collection of projects, ideas and visual experiments.">Здесь будут проекты, идеи и визуальные эксперименты.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр проектов">
+        <button class="filter active" data-filter="all" data-ru="Все" data-en="All">Все</button>
+        <button class="filter" data-filter="branding" data-ru="Айдентика" data-en="Branding">Айдентика</button>
+        <button class="filter" data-filter="print" data-ru="Печатный дизайн" data-en="Print">Печатный дизайн</button>
+        <button class="filter" data-filter="digital" data-ru="Digital" data-en="Digital">Digital</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-category="branding"><div class="project-art art-blue"><span class="art-label">PROJECT 001</span><div class="mock-logo">NOVA<span>®</span></div><div class="art-orbit"></div><span class="art-caption">VISUAL IDENTITY / CONCEPT</span></div><div class="project-info"><div><h3>Название проекта</h3><p data-ru="Концепция фирменного стиля" data-en="Visual identity concept">Концепция фирменного стиля</p></div><span>01 ↗</span></div></article>
+        <article class="project-card" data-category="print"><div class="project-art art-silver"><span class="art-label">PROJECT 002</span><div class="poster-type">MAKE<br>IT<br><em>LOUD.</em></div><span class="poster-star">✳</span><span class="art-caption">POSTER / EXPERIMENT</span></div><div class="project-info"><div><h3>Название проекта</h3><p data-ru="Постер / типографический эксперимент" data-en="Poster / type experiment">Постер / типографический эксперимент</p></div><span>02 ↗</span></div></article>
+        <article class="project-card" data-category="digital"><div class="project-art art-lilac"><span class="art-label">PROJECT 003</span><div class="window-card"><div class="window-bar">NEW_PRESENTATION.exe <b>×</b></div><div class="window-body">IDEAS<br><strong>IN MOTION</strong><small>SLIDE DESIGN / 2026</small></div></div><span class="art-caption">PRESENTATION / CONCEPT</span></div><div class="project-info"><div><h3>Название проекта</h3><p data-ru="Дизайн презентации" data-en="Presentation design">Дизайн презентации</p></div><span>03 ↗</span></div></article>
+      </div>
+      <p class="placeholder-note mono" data-ru="* ДЕМОНСТРАЦИОННЫЕ МАКЕТЫ — ЗАМЕНИМ НА ТВОИ РАБОТЫ" data-en="* PLACEHOLDER VISUALS — WILL BE REPLACED WITH YOUR WORK">* ДЕМОНСТРАЦИОННЫЕ МАКЕТЫ — ЗАМЕНИМ НА ТВОИ РАБОТЫ</p>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-heading"><div><p class="eyebrow mono">02 / ABOUT</p><h2 data-ru="Кто за этим стоит<span>?</span>" data-en="Who's behind it<span>?</span>">Кто за этим стоит<span>?</span></h2></div></div>
+      <div class="about-panel">
+        <div class="about-stamp">DK<br><small>CREATIVE<br>UNIT</small></div>
+        <div class="about-copy"><p class="big-copy" data-ru="Дизайн — это способ превратить мысль в визуальный язык." data-en="Design is a way to turn an idea into a visual language.">Дизайн — это способ превратить мысль в визуальный язык.</p><p data-ru="Я Dakusha, графический дизайнер. Работаю с типографикой, композицией и визуальными системами. Здесь постепенно собираются мои проекты и эксперименты." data-en="I'm Dakusha, a graphic designer exploring typography, composition and visual systems. This is where my projects and experiments come together.">Я Dakusha, графический дизайнер. Работаю с типографикой, композицией и визуальными системами. Здесь постепенно собираются мои проекты и эксперименты.</p><div class="skill-tags"><span>TYPOGRAPHY</span><span>COMPOSITION</span><span>VISUAL THINKING</span></div></div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading"><div><p class="eyebrow mono">03 / WHAT I DO</p><h2 data-ru="Чем могу помочь<span>.</span>" data-en="What I can do<span>.</span>">Чем могу помочь<span>.</span></h2></div></div>
+      <div class="service-list">
+        <div class="service-row"><span class="service-num mono">01</span><h3 data-ru="Логотипы и айдентика" data-en="Logos & visual identity">Логотипы и айдентика</h3><span class="service-desc" data-ru="Образ бренда и система визуальных элементов" data-en="Brand image and visual system">Образ бренда и система визуальных элементов</span><b>↗</b></div>
+        <div class="service-row"><span class="service-num mono">02</span><h3 data-ru="Визитки и печатный дизайн" data-en="Business cards & print">Визитки и печатный дизайн</h3><span class="service-desc" data-ru="Макеты, которые работают в реальном формате" data-en="Layouts made for real-world print">Макеты, которые работают в реальном формате</span><b>↗</b></div>
+        <div class="service-row"><span class="service-num mono">03</span><h3 data-ru="Презентации" data-en="Presentations">Презентации</h3><span class="service-desc" data-ru="Структура, визуальная логика и оформление" data-en="Structure, visual logic and design">Структура, визуальная логика и оформление</span><b>↗</b></div>
+        <div class="service-row"><span class="service-num mono">04</span><h3 data-ru="Постеры и графика" data-en="Posters & graphics">Постеры и графика</h3><span class="service-desc" data-ru="Типографика, композиция и настроение" data-en="Typography, composition and mood">Типографика, композиция и настроение</span><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-card"><p class="eyebrow mono">04 / CONTACT</p><h2 data-ru="Есть идея?<br>Давай обсудим<span>!</span>" data-en="Got an idea?<br>Let's talk<span>!</span>">Есть идея?<br>Давай обсудим<span>!</span></h2><p data-ru="Для вопросов и предложений — напиши мне в Telegram." data-en="For questions and project inquiries, find me on Telegram.">Для вопросов и предложений — напиши мне в Telegram.</p><a class="telegram-link" href="https://t.me/Dakusho" target="_blank" rel="noopener noreferrer"><span>TELEGRAM</span><strong>@Dakusho ↗</strong></a></div>
+      <div class="contact-orb">LET'S<br>MAKE<br><span>IT</span><br>VISUAL.</div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="wordmark" href="#home">DAKUSHA<span>®</span></a><span class="mono">INDEPENDENT GRAPHIC DESIGNER</span><a href="#home" class="back-top" data-ru="НАВЕРХ ↑" data-en="BACK TO TOP ↑">НАВЕРХ ↑</a><small>© 2026 DAKUSHA</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
